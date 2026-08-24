@@ -1,0 +1,19 @@
+src/utils/fetch-retry.ts
+  s_df75e3c36365a7::t_b48c910f0f3254 1-2,51-74,77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "871d0e6eb83c5726d8b1c8260febe416161c0fa2",
+  "prompts": {},
+  "sessions": {
+    "s_df75e3c36365a7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_fd9c3844bffebcBXOFywY4JsN1",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Justin Hutchings <12853539+jhutchings1@users.noreply.github.com>"
+    }
+  }
+}
