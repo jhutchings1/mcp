@@ -24,11 +24,11 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Run Bonk
-        uses: ask-bonk/ask-bonk/github@main
+        uses: jhutchings1/ask-bonk/github@main
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_AI_GATEWAY_ACCOUNT_ID }}
           CLOUDFLARE_GATEWAY_ID: ${{ secrets.CF_AI_GATEWAY_NAME }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CF_AI_GATEWAY_TOKEN }}
         with:
-          model: 'cloudflare-ai-gateway/anthropic/claude-opus-4-6'
+          model: '@cf/moonshotai/kimi-k2.6'
           mentions: '/bonk,@ask-bonk'
